@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Wifeyy Priyani ❤️</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; font-family: 'Courier New', cursive, sans-serif; color: white; text-align: center; overflow: hidden; position: relative;
+            background-image: url('https://as2.ftcdn.net/jpg/05/68/16/33/1000_F_568163364_7tcZjIMBD7O5lhg9PMKKj5Dhwyiv2SAo.jpg');
+            background-size: cover; background-position: center;
+        }
+        .container { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; }
+        h1 { font-size: 3.5em; text-shadow: 0 0 20px rgba(255, 105, 180, 0.8); margin-bottom: 20px; }
+        p { font-size: 1.8em; text-shadow: 0 0 10px rgba(0, 0, 0, 0.7); }
+        button { margin-top: 40px; padding: 15px 30px; font-size: 1.5em; background: rgba(255, 105, 180, 0.7); color: white; border: none; border-radius: 50px; cursor: pointer; box-shadow: 0 0 15px rgba(255, 105, 180, 0.8); transition: 0.3s; }
+        button:hover { background: rgba(255, 20, 147, 0.9); transform: scale(1.1); }
+        .heart { position: absolute; top: -50px; font-size: 30px; animation: fall linear infinite; opacity: 0.8; pointer-events: none; }
+        @keyframes fall { to { transform: translateY(100vh); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>I Love You My Wifeyy Soo Much ...... ❤️❤️❤️</h1>
+        <p>(Click Next to read my heart...)</p>
+        <button onclick="window.location.href='letter.html'">Next 💕</button>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = Math.random() > 0.5 ? '❤️' : '🩷';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 5 + 5 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 10000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>

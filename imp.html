@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Important You Are ❤️</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; font-family: 'Courier New', cursive, sans-serif; color: white; text-align: center; overflow: hidden; position: relative;
+            background-image: url('https://png.pngtree.com/background/20220731/original/pngtree-blurred-gradient-valentine-s-day-pink-hearts-background-picture-image_1908774.jpg');
+            background-size: cover; background-position: center;
+        }
+        .container { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; }
+        h1 { font-size: 3.5em; text-shadow: 0 0 20px rgba(255, 105, 180, 0.8); margin-bottom: 20px; }
+        p { font-size: 1.8em; max-width: 800px; line-height: 1.6; text-shadow: 0 0 10px rgba(0, 0, 0, 0.7); margin: 20px; }
+        .heart { position: absolute; top: -50px; font-size: 30px; animation: fall linear infinite; opacity: 0.8; pointer-events: none; }
+        @keyframes fall { to { transform: translateY(100vh); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>How Important You Are, My Wifeyy ❤️</h1>
+        <p>You are not just a part of my life - you are my life.<br>
+        You are the reason I wake up with a smile, the peace in my chaos, and the light in my darkest days.<br>
+        Every beat of my heart whispers your name. Every dream I have includes you.<br>
+        You are my strength when I'm weak, my courage when I'm scared.<br>
+        You are the most important person in my world.<br>
+        My today, my tomorrow, my forever.<br>
+        Without you, nothing makes sense.<br>
+        With you, everything is perfect.<br>
+        I love you more than anything, to you my wifeyy. 🥰❤️</p>
+        <p>(This is the end... but our love is forever 💕)</p>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = Math.random() > 0.5 ? '❤️' : '🩷';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 5 + 5 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 10000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>

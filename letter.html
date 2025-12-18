@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Letter To My Priyani 🩷</title>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; font-family: 'Courier New', cursive, sans-serif; color: white; text-align: center; overflow: hidden; position: relative;
+            background-image: url('https://img.freepik.com/free-vector/eye-catching-cute-love-heart-pattern-backdrop-design_1017-49287.jpg');
+            background-size: cover; background-position: center;
+        }
+        .container { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 20px; }
+        h1 { font-size: 3.5em; text-shadow: 0 0 20px rgba(255, 105, 180, 0.8); margin-bottom: 20px; }
+        p { font-size: 1.8em; max-width: 800px; line-height: 1.6; text-shadow: 0 0 10px rgba(0, 0, 0, 0.7); margin: 20px; }
+        .emoji { font-size: 2em; }
+        button { margin-top: 40px; padding: 15px 30px; font-size: 1.5em; background: rgba(255, 105, 180, 0.7); color: white; border: none; border-radius: 50px; cursor: pointer; box-shadow: 0 0 15px rgba(255, 105, 180, 0.8); transition: 0.3s; }
+        button:hover { background: rgba(255, 20, 147, 0.9); transform: scale(1.1); }
+        .heart { position: absolute; top: -50px; font-size: 30px; animation: fall linear infinite; opacity: 0.8; pointer-events: none; }
+        @keyframes fall { to { transform: translateY(100vh); } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>A Letter To My Priyani 🩷</h1>
+        <p>Falling in love with you wasn't something I planned, but it became the most beautiful part of my life. I see honesty in your heart and kindness in your soul. Sometimes I wonder what I did to deserve someone like you. There isn't a day that passes when I don't think of you. Words could never fully express how much I love you. I never imagined I could feel so safe and at peace with someone, like being home. I can't wait to see you, hold you close, and tell you how deeply I love you. You have my whole heart.</p>
+        <p>And if thousand times you doubt my love for you, <span class="emoji">🩷</span><br>
+        thousand times I will remind you that you are the only person I want in my life <span class="emoji">🥹</span></p>
+        <button onclick="window.location.href='important.html'">Next 💖</button>
+    </div>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('heart');
+            heart.innerHTML = Math.random() > 0.5 ? '❤️' : '🩷';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 5 + 5 + 's';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 10000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
